@@ -1,0 +1,67 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 800 600] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 2047 >>
+stream
+0.08 0.14 0.24 rg BT /F2 25 Tf 35 556 Td (Hello Cloud | AWS architecture) Tj ET
+0.08 0.14 0.24 rg BT /F1 13 Tf 35 531 Td (Seoul \(ap-northeast-2\)   /   Planned deployment) Tj ET
+1 1 1 rg 0.24 0.40 0.61 RG 1.5 w 35 439 300 64 re B
+0.08 0.14 0.24 rg BT /F2 16 Tf 51 475 Td (Internet client) Tj ET
+0.08 0.14 0.24 rg BT /F1 13 Tf 51 452 Td (GET http://PUBLIC_IP/health) Tj ET
+0.94 0.97 1 rg 0.24 0.40 0.61 RG 1.5 w 35 64 730 340 re B
+0.08 0.14 0.24 rg BT /F2 17 Tf 53 374 Td (VPC 10.0.0.0/16) Tj ET
+1 1 1 rg 0.24 0.40 0.61 RG 1.5 w 55 278 216 71 re B
+0.08 0.14 0.24 rg BT /F2 15 Tf 68 320 Td (Internet Gateway) Tj ET
+0.08 0.14 0.24 rg BT /F1 13 Tf 68 298 Td (Attached to the VPC) Tj ET
+0.89 0.94 1 rg 0.24 0.40 0.61 RG 1.5 w 318 99 426 250 re B
+0.08 0.14 0.24 rg BT /F2 16 Tf 336 322 Td (Public Subnet 10.0.1.0/24) Tj ET
+1 1 1 rg 0.24 0.40 0.61 RG 1.5 w 336 224 236 73 re B
+0.08 0.14 0.24 rg BT /F2 15 Tf 346 273 Td (Security Group) Tj ET
+0.08 0.14 0.24 rg BT /F1 12 Tf 346 253 Td (TCP 80 from 0.0.0.0/0) Tj ET
+0.08 0.14 0.24 rg BT /F1 12 Tf 346 235 Td (TCP 22 from learner IPv4 /32) Tj ET
+1 1 1 rg 0.24 0.40 0.61 RG 1.5 w 599 224 127 73 re B
+0.08 0.14 0.24 rg BT /F2 14 Tf 611 273 Td (EC2 / Nginx) Tj ET
+0.08 0.14 0.24 rg BT /F1 12 Tf 611 253 Td (Public IPv4) Tj ET
+0.08 0.14 0.24 rg BT /F1 12 Tf 611 235 Td (EBS 8 GiB) Tj ET
+1 1 1 rg 0.24 0.40 0.61 RG 1.5 w 336 126 390 64 re B
+0.08 0.14 0.24 rg BT /F2 14 Tf 347 164 Td (Associated Route Table) Tj ET
+0.08 0.14 0.24 rg BT /F1 12 Tf 347 143 Td (10.0.0.0/16 -> local   |   0.0.0.0/0 -> Internet Gateway) Tj ET
+0.12 0.34 0.68 RG 2 w 160 439 m 160 349 l S
+0.12 0.34 0.68 rg 160 349 m 155 357 l 165 357 l h f
+0.12 0.34 0.68 RG 2 w 271 255 m 336 255 l S
+0.12 0.34 0.68 rg 336 255 m 328 260 l 328 250 l h f
+0.12 0.34 0.68 RG 2 w 160 278 m 160 255 l 271 255 l S
+0.12 0.34 0.68 RG 2 w 572 255 m 599 255 l S
+0.12 0.34 0.68 rg 599 255 m 591 260 l 591 250 l h f
+0.08 0.14 0.24 rg BT /F1 11 Tf 35 35 Td (Blue arrows show inbound HTTP. The subnet default route sends internet-bound traffic to the gateway.) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000257 00000 n 
+0000000327 00000 n 
+0000000402 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+2501
+%%EOF

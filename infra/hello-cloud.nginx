@@ -1,0 +1,14 @@
+server {
+    listen 80 default_server;
+    server_name _;
+    root /var/www/hello-cloud;
+    index index.html;
+
+    location = /health {
+        default_type text/plain;
+    }
+
+    location / {
+        try_files $uri $uri/ =404;
+    }
+}
